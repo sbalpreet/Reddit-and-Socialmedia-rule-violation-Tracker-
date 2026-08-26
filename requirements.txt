@@ -1,0 +1,12 @@
+flask
+flask-cors
+python-dotenv
+praw
+python-docx
+langchain
+langchain-core
+langchain-groq
+langchain-chroma
+langchain-huggingface
+chromadb
+sentence-transformers
